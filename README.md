@@ -1,4 +1,5 @@
 # README
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/13TPfVn-IyHp_iz0vAhTmTTelJsj953VA?usp=sharing)
 # EverPeak Retail Analysis – Sprint 6
 
 Este repositorio contiene el análisis realizado durante el Sprint 6 del caso EverPeak–SilverBasket.
